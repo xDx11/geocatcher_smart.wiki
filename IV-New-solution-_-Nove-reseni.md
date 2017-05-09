@@ -11,7 +11,9 @@ Samotná mapa bude uživateli nabízet základní možnosti jako přibližován�
 Důležitou SMART funkcionalitou převyšující konkurenci bude plánování trasy po geokeších a pokusit se najít optimální trasu z počátečního zvoleného bodu po zvolených geokeší, resp. ukazatelů na mapě. Jedná se o zjednodušenou alternativa grafového problému obchodního cestujícího [14], kdy cílem obchodního cestujícího je projít v nejkratší vzdálenosti všechny body a skončit ve startovní pozici. V dalších verzích aplikace bude implementováno i kružnicové řešení trasy stylu start-start a trasování z uživatelovy pozice. Vývojový diagram algoritmu trasování s vykreslování trasy [15] je vyobrazen na obrázku 2. 
 <br /><br />
 Ke zbylým SMART funkcionalitám bude aplikace obsahovat kompass vytvoření pomocí sensorů mobilního zařízení, resp. sensoru magnetometru a akcelometru. Kompas dále bude rozšířen na funkcionalitu point-to-point navigace, jako navigační pomůcka pro uživatele mající problémy s orientací v mapě.
-
-![](http://img20.rajce.idnes.cz/d2001/14/14022/14022602_a002a352a8d2ce3a7fc8d63dfe3d27aa/images/geo_02.jpg?ver=0)
+<p align="center">
+<img src="http://img20.rajce.idnes.cz/d2001/14/14022/14022602_a002a352a8d2ce3a7fc8d63dfe3d27aa/images/geo_02.jpg?ver=0" />
 
 Obrázek 2 - Vývojový diagram algoritmu plánování a optimalizace SMART trasy s pomocí vykreslování Google API Direction [15].
+</p>
+
