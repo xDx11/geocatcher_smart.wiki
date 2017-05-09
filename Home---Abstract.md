@@ -1,5 +1,6 @@
-#SMART Geocaching
+# SMART Geocaching
 
+## Information about author:
 Radek Souček <br />
 Faculty of Informatics and Management <br />
 University of Hradec Kralove,<br />
